@@ -1,0 +1,44 @@
+.income-details
+{
+    display: flex;
+    flex-direction: column;
+}
+.expense-details
+{
+    display: flex;
+    flex-direction: column;
+}
+.budget-left-details
+{
+    display: flex;
+    flex-direction: column;
+}
+
+.card
+{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+.progress-container {
+  width: 100%;
+  height: 15px;
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: green;
+  border-radius: 20px;
+  transition: .5s;
+}
+
+.progress-info
+{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
