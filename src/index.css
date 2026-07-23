@@ -42,3 +42,7 @@
     justify-content: space-between;
     margin-bottom: 10px;
 }
+.transaction-scroll {
+  max-height: 70vh;
+  overflow-y: auto;
+}
